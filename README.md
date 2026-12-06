@@ -1,4 +1,4 @@
-![Header](./Banner.jpeg)
+![Header](./Banner.jpg)
 
 
 
